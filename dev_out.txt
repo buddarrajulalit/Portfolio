@@ -1,0 +1,5 @@
+   Γû▓ Next.js 14.1.0
+   - Local:        http://localhost:3000
+   - Environments: .env.local
+
+ Γ£ô Ready in 2.1s
