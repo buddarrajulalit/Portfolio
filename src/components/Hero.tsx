@@ -208,7 +208,7 @@ export default function Hero() {
                     transition={{ duration: 0.7, delay: 0.1 }}
                 >
                     <h1 className="section-title mb-4" id="hero-title">
-                        <span style={{ color: "var(--text-primary)" }}>Hi, I'm </span>
+                        <span style={{ color: "var(--text-primary)" }}>Hi, I&apos;m </span>
                         <span className="gradient-text">Lalit Buddarraju</span>
                     </h1>
                 </motion.div>

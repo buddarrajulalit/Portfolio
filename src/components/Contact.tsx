@@ -372,7 +372,7 @@ export default function Contact() {
                                         id="contact-success"
                                     >
                                         <CheckCircle2 className="w-4 h-4 shrink-0" />
-                                        Message sent successfully! I'll get back to you within 24–48 hours.
+                                        Message sent successfully! I&apos;ll get back to you within 24–48 hours.
                                     </motion.div>
                                 )}
                             </AnimatePresence>
