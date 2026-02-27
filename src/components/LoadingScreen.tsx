@@ -66,7 +66,7 @@ export default function LoadingScreen() {
                         className="text-lg font-semibold mb-2"
                         style={{ color: "var(--text-primary)" }}
                     >
-                        Lalit Buddarraju
+                        Buddarraju Lalit
                     </motion.p>
                     <motion.p
                         initial={{ opacity: 0 }}

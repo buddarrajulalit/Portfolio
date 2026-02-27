@@ -14,7 +14,7 @@ const socialLinks = [
     },
     {
         icon: Linkedin,
-        href: "https://linkedin.com/in/lalitbuddarraju",
+        href: "https://www.linkedin.com/in/buddarraju-lalit/",
         label: "LinkedIn",
         id: "hero-linkedin",
     },
@@ -209,7 +209,7 @@ export default function Hero() {
                 >
                     <h1 className="section-title mb-4" id="hero-title">
                         <span style={{ color: "var(--text-primary)" }}>Hi, I&apos;m </span>
-                        <span className="gradient-text">Lalit Buddarraju</span>
+                        <span className="gradient-text">Buddarraju Lalit</span>
                     </h1>
                 </motion.div>
 

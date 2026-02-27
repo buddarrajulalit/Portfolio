@@ -84,9 +84,12 @@ export default function About() {
                             >
                                 {/* Avatar placeholder */}
                                 <div className="w-36 h-36 mx-auto mb-6 relative">
-                                    <div className="w-full h-full rounded-2xl bg-gradient-to-br from-primary-500 via-accent-500 to-cyan-500 flex items-center justify-center text-5xl font-bold text-white shadow-2xl">
-                                        LB
-                                    </div>
+                                    <img
+                                        src="/profile.png"
+                                        alt="Buddarraju Lalit"
+                                        className="w-full h-full rounded-2xl object-cover shadow-2xl"
+                                        style={{ border: "3px solid rgba(99,102,241,0.4)" }}
+                                    />
                                     <div className="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-green-400 border-4 flex items-center justify-center"
                                         style={{ borderColor: "var(--bg-secondary)" }}>
                                         <div className="w-3 h-3 rounded-full bg-white" />

@@ -15,11 +15,11 @@ const inter = Inter({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://lalitbuddarraju.vercel.app";
 
 export const metadata: Metadata = {
-    title: "Lalit Buddarraju | AI & Data Science | Full Stack Developer",
+    title: "Buddarraju Lalit | AI & Data Science | Full Stack Developer",
     description:
-        "Portfolio of Lalit Buddarraju — AI & Data Science undergraduate and Full Stack Developer specializing in Machine Learning, NLP, FastAPI, React, and Next.js. Building intelligent systems and modern web applications.",
+        "Portfolio of Buddarraju Lalit — AI & Data Science undergraduate and Full Stack Developer specializing in Machine Learning, NLP, FastAPI, React, and Next.js. Building intelligent systems and modern web applications.",
     keywords: [
-        "Lalit Buddarraju",
+        "Buddarraju Lalit",
         "Buddarraju Lalit",
         "AI Developer",
         "Data Science",
@@ -35,22 +35,22 @@ export const metadata: Metadata = {
         "Portfolio",
         "Prodigy InfoTech",
     ],
-    authors: [{ name: "Lalit Buddarraju", url: siteUrl }],
-    creator: "Lalit Buddarraju",
+    authors: [{ name: "Buddarraju Lalit", url: siteUrl }],
+    creator: "Buddarraju Lalit",
     metadataBase: new URL(siteUrl),
     alternates: { canonical: "/" },
     openGraph: {
         type: "website",
         locale: "en_US",
         url: siteUrl,
-        title: "Lalit Buddarraju | AI & Full Stack Developer",
+        title: "Buddarraju Lalit | AI & Full Stack Developer",
         description:
             "AI & Data Science undergraduate building intelligent systems and modern web experiences.",
-        siteName: "Lalit Buddarraju Portfolio",
+        siteName: "Buddarraju Lalit Portfolio",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Lalit Buddarraju | AI & Full Stack Developer",
+        title: "Buddarraju Lalit | AI & Full Stack Developer",
         description:
             "AI & Data Science undergraduate building intelligent systems and modern web experiences.",
         creator: "@lalitbuddarraju",

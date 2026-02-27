@@ -62,7 +62,7 @@ const socialLinks = [
     {
         icon: Linkedin,
         label: "LinkedIn",
-        href: "https://linkedin.com/in/lalitbuddarraju",
+        href: "https://www.linkedin.com/in/buddarraju-lalit/",
         color: "#0a66c2",
     },
     {

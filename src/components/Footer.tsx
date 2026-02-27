@@ -27,7 +27,7 @@ const footerLinks = {
         },
         {
             label: "LinkedIn",
-            href: "https://linkedin.com/in/lalitbuddarraju",
+            href: "https://www.linkedin.com/in/buddarraju-lalit/",
             external: true,
         },
         {
@@ -47,7 +47,7 @@ const socialLinks = [
     },
     {
         icon: Linkedin,
-        href: "https://linkedin.com/in/lalitbuddarraju",
+        href: "https://www.linkedin.com/in/buddarraju-lalit/",
         label: "LinkedIn",
         id: "footer-linkedin",
     },
@@ -190,7 +190,7 @@ export default function Footer() {
                         className="text-sm flex items-center gap-1.5"
                         style={{ color: "var(--text-muted)" }}
                     >
-                        © {currentYear} Lalit Buddarraju. Made with{" "}
+                        © {currentYear} Buddarraju Lalit. Made with{" "}
                         <Heart className="w-3.5 h-3.5 text-red-400 inline" /> and{" "}
                         <Code2 className="w-3.5 h-3.5 text-primary-400 inline" />
                     </p>
